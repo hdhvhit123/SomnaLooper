@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SomnaLooper — Privacy Policy &amp; Support</title>
+  <meta name="description" content="Official Privacy Policy, Wellness Disclaimer, and Support page for SomnaLooper Android app. 100% offline, zero ads, no data collection." />
+  <style>
+    :root {
+      color-scheme: dark;
+      --bg: #050811;
+      --bg-top: #0b132b;
+      --card: #0c1222;
+      --card-elevated: #141d33;
+      --border: #223052;
+      --text: #f1f5f9;
+      --muted: #a6b4c8;
+      --accent: #38d9c0;
+      --primary: #7c9bff;
+      --purple: #a78bfa;
+      --warn: #f5a962;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+      background: linear-gradient(180deg, var(--bg-top) 0%, var(--bg) 38%, #03050b 100%);
+      color: var(--text);
+      line-height: 1.65;
+      min-height: 100vh;
+      padding: 24px 16px 72px;
+    }
+    main { max-width: 840px; margin: 0 auto; }
+    header {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: space-between;
+      gap: 16px;
+      padding: 20px 0 22px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .brand { display: flex; align-items: center; gap: 14px; }
+    .logo {
+      width: 48px; height: 48px; border-radius: 14px;
+      background: linear-gradient(135deg, #101d3f, #1a1542);
+      border: 1px solid rgba(124,155,255,0.45);
+      display: grid; place-items: center;
+    }
+    h1 { margin: 0; font-size: 26px; letter-spacing: -0.02em; }
+    .subtitle { margin: 2px 0 0; color: var(--accent); font-size: 13px; font-weight: 500; }
+    .lang-toggle {
+      display: inline-flex; gap: 6px;
+      background: var(--card); border: 1px solid var(--border);
+      padding: 4px; border-radius: 12px;
+    }
+    .lang-toggle button {
+      border: 0; background: transparent; color: var(--muted);
+      padding: 7px 14px; border-radius: 8px; cursor: pointer;
+      font-weight: 600; font-size: 13px;
+    }
+    .lang-toggle button.active {
+      background: var(--primary); color: var(--bg);
+    }
+    .badges { display: flex; flex-wrap: wrap; gap: 10px; margin-bottom: 20px; }
+    .badge {
+      padding: 6px 12px; border-radius: 999px; font-size: 12px; font-weight: 600;
+      background: rgba(56,217,192,0.1); border: 1px solid rgba(56,217,192,0.35); color: var(--accent);
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 22px 24px;
+      margin-bottom: 18px;
+    }
+    h2 { margin: 0 0 12px; font-size: 20px; color: var(--primary); }
+    h3 { margin: 18px 0 6px; font-size: 16px; color: var(--accent); }
+    .warn { color: var(--warn); }
+    ul { margin: 8px 0 0 20px; padding: 0; }
+    li { margin-bottom: 6px; }
+    a { color: var(--accent); }
+    code {
+      background: var(--card-elevated); padding: 2px 6px; border-radius: 6px;
+      font-size: 13px; color: #dbeafe;
+    }
+    .meta { color: var(--muted); font-size: 13px; margin-top: 24px; text-align: center; }
+    .hidden { display: none; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <div class="brand">
+        <div class="logo" aria-hidden="true">
+          <svg width="28" height="28" viewBox="0 0 24 24" fill="none">
+            <path d="M13.5 3.2C8.7 3.2 4.8 7.1 4.8 11.9c0 4.8 3.9 8.7 8.7 8.7 2.4 0 4.6-1 6.2-2.6-.8.2-1.6.3-2.4.3-4.5 0-8.2-3.7-8.2-8.2 0-2.8 1.4-5.3 3.6-6.8.3-.1.5-.1.8-.1z" fill="#F1F5F9"/>
+            <path d="M16.5 9.5v4.5M19.5 11v2" stroke="#38D9C0" stroke-width="1.8" stroke-linecap="round"/>
+          </svg>
+        </div>
+        <div>
+          <h1>SomnaLooper</h1>
+          <p class="subtitle">Official Privacy Policy &amp; Support · com.somnalooper.app</p>
+        </div>
+      </div>
+      <div class="lang-toggle" role="tablist" aria-label="Language switch">
+        <button id="btn-en" class="active" type="button" onclick="setLang('en')">English</button>
+        <button id="btn-vi" type="button" onclick="setLang('vi')">Tiếng Việt</button>
+      </div>
+    </header>
+
+    <div class="badges">
+      <span class="badge">100% Offline</span>
+      <span class="badge">Zero Ads</span>
+      <span class="badge">No Account Required</span>
+      <span class="badge">No Data Collection</span>
+    </div>
+
+    <div id="content-vi" class="hidden" lang="vi">
+      <section>
+        <h2>Chính sách quyền riêng tư</h2>
+        <p><strong>Ngày hiệu lực:</strong> 23/12/2026 · <strong>Ứng dụng:</strong> SomnaLooper (<code>com.somnalooper.app</code>)</p>
+        <p>SomnaLooper là ứng dụng trộn âm thanh thiên nhiên, tần số ồn, sóng não Binaural và hẹn giờ ngủ thông minh hoạt động <strong>100% cục bộ trên thiết bị (0 Backend)</strong>.</p>
+
+        <h3>1. Dữ liệu thu thập</h3>
+        <p><strong>Không thu thập bất kỳ dữ liệu nào.</strong> SomnaLooper không thu thập, không truyền tải lên máy chủ, không lưu trữ bên ngoài và không chia sẻ dữ liệu cá nhân, định danh thiết bị, vị trí, danh bạ, dữ liệu phân tích hay tệp âm thanh của người dùng.</p>
+
+        <h3>2. Lưu trữ cục bộ &amp; Xóa dữ liệu</h3>
+        <ul>
+          <li>Công thức trộn âm tự tạo, cài đặt hẹn giờ, lịch sử nghe và tham chiếu URI tới file audio bạn tự chọn qua trình chọn tệp hệ thống (SAF) chỉ lưu nội bộ trên thiết bị bằng Room Database và DataStore.</li>
+          <li>Ứng dụng tắt sao lưu đám mây (<code>allowBackup="false"</code>) để giữ dữ liệu hoàn toàn trên máy.</li>
+          <li>Bạn có thể xóa sạch dữ liệu bất cứ lúc nào tại <em>Cài đặt → Xóa toàn bộ dữ liệu cục bộ</em> hoặc bằng cách gỡ cài đặt ứng dụng.</li>
+        </ul>
+
+        <h3>3. Quyền hệ thống tối thiểu</h3>
+        <ul>
+          <li><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>: giữ âm thanh phát liền mạch khi tắt màn hình.</li>
+          <li><code>POST_NOTIFICATIONS</code>: hiển thị điều khiển phát/tạm dừng/hẹn giờ trên thông báo (tùy chọn).</li>
+          <li><code>WAKE_LOCK</code>: ngăn ngắt âm thanh khi đang phát nền (giải phóng ngay khi dừng).</li>
+          <li><code>VIBRATE</code>: rung nhẹ khi xoay mặt đồng hồ hẹn giờ.</li>
+          <li><strong>Không</strong> xin quyền <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, vị trí, danh bạ, camera, micro hay bộ nhớ rộng.</li>
+        </ul>
+
+        <h3>4. Bên thứ ba, Quảng cáo &amp; Trẻ em</h3>
+        <p>SomnaLooper không chứa SDK quảng cáo, không có theo dõi (tracking), không dùng thanh toán trong ứng dụng và không thu thập bất kỳ dữ liệu nào của trẻ em.</p>
+
+        <h3 class="warn">5. Lưu ý sức khỏe &amp; Miễn trừ y tế</h3>
+        <p>Âm thanh môi trường và sóng não Binaural chỉ nhằm mục đích thư giãn, hỗ trợ tập trung và chăm sóc sức khỏe tinh thần thông thường. Đây <strong>không phải thiết bị y tế</strong> và không có tác dụng chẩn đoán, điều trị hay chữa khỏi bệnh lý nào. Không nghe sóng não Binaural khi đang lái xe hoặc vận hành máy móc. Người có tiền sử động kinh hoặc vấn đề thính giác nên tham khảo ý kiến bác sĩ trước khi dùng.</p>
+
+        <h3>6. Liên hệ hỗ trợ</h3>
+        <p>Email: <a href="mailto:support@somnalooper.app">support@somnalooper.app</a></p>
+      </section>
+    </div>
+
+    <div id="content-en" lang="en">
+      <section>
+        <h2>Privacy Policy</h2>
+        <p><strong>Effective Date:</strong> December 23, 2026 · <strong>App:</strong> SomnaLooper (<code>com.somnalooper.app</code>)</p>
+        <p>SomnaLooper is an ambient sleep sound mixer, focus companion, and smart timer app that operates <strong>100% on-device with zero backend servers</strong>.</p>
+
+        <h3>1. Data Collection</h3>
+        <p><strong>None.</strong> SomnaLooper does not collect, transmit, store externally, or share any personal data, device identifiers, location, contacts, usage analytics, or personal audio files.</p>
+
+        <h3>2. Local Storage &amp; Data Deletion</h3>
+        <ul>
+          <li>Custom presets, timer settings, listening history, and Storage Access Framework (SAF) URIs for local audio files remain exclusively on your device in Room Database and DataStore.</li>
+          <li>Cloud auto-backup is disabled (<code>allowBackup="false"</code>) to keep your data strictly local.</li>
+          <li>You can erase all local data anytime via <em>Settings → Delete all local app data</em> or by uninstalling the app.</li>
+        </ul>
+
+        <h3>3. Minimal System Permissions</h3>
+        <ul>
+          <li><code>FOREGROUND_SERVICE</code> &amp; <code>FOREGROUND_SERVICE_MEDIA_PLAYBACK</code>: keeps audio playing smoothly with the screen off.</li>
+          <li><code>POST_NOTIFICATIONS</code>: displays playback controls in the notification shade (optional).</li>
+          <li><code>WAKE_LOCK</code>: keeps audio uninterrupted while actively playing (released immediately on pause/stop).</li>
+          <li><code>VIBRATE</code>: subtle haptic feedback when rotating the sleep timer dial.</li>
+          <li>Does <strong>NOT</strong> request <code>INTERNET</code>, <code>ACCESS_NETWORK_STATE</code>, location, contacts, camera, microphone, or broad storage permissions.</li>
+        </ul>
+
+        <h3>4. Third-Party SDKs, Ads &amp; Children</h3>
+        <p>SomnaLooper contains zero ad SDKs, zero analytics/tracking libraries, no in-app purchases, and collects no children's personal data.</p>
+
+        <h3 class="warn">5. Wellness &amp; Non-Medical Disclaimer</h3>
+        <p>Ambient soundscapes and binaural beats are provided strictly for relaxation, focus, and general wellness. SomnaLooper is <strong>not a medical device</strong> and is not intended to diagnose, treat, cure, or prevent any medical condition. Do not listen to binaural beats while driving or operating heavy machinery. People with epilepsy or auditory conditions should consult a qualified healthcare professional before use.</p>
+
+        <h3>6. Support Contact</h3>
+        <p>Email: <a href="mailto:support@somnalooper.app">support@somnalooper.app</a></p>
+      </section>
+    </div>
+
+    <p class="meta">SomnaLooper · Direct Privacy Policy URL: <a href="privacy-policy.html">privacy-policy.html</a></p>
+  </main>
+
+  <script>
+    function setLang(lang) {
+      document.getElementById('content-vi').classList.toggle('hidden', lang !== 'vi');
+      document.getElementById('content-en').classList.toggle('hidden', lang !== 'en');
+      document.getElementById('btn-vi').classList.toggle('active', lang === 'vi');
+      document.getElementById('btn-en').classList.toggle('active', lang === 'en');
+      document.documentElement.lang = lang;
+    }
+  </script>
+</body>
+</html>
